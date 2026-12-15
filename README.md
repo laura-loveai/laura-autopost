@@ -16,6 +16,10 @@ Es wird nur gepostet, was in `posts.json` auf `"freigegeben": true` steht.
 5. Actions > Instagram-Posts > Run workflow. "Nur testen" angehakt lassen.
    Im Protokoll muss "Verbunden mit @laura_loveai" stehen.
 
+## Storys
+
+Storys: Eintrag mit `"story": true`, Bild 9:16 (1080x1920) in `bilder/storys`, Caption leer. Link-Sticker kann die API nicht setzen, deshalb steht „More of me · link in bio“ im Bild.
+
 ## Jede Woche
 
 1. Bilder als **JPG** in den Ordner `bilder` laden (Hochformat 4:5).

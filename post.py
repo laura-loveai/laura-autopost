@@ -37,7 +37,7 @@ def due_posts(posts, done, now):
 
 
 def media_of(p):
-    """Dateien eines Posts: "video" (Reel), "bilder" (Karussell) oder "bild"."""
+    """Dateien eines Posts: "video" (Reel), "bilder" (Karussell) oder "bild" (auch Story mit "story": true)."""
     return [p["video"]] if "video" in p else p.get("bilder") or [p["bild"]]
 
 
@@ -66,7 +66,9 @@ def wait_ready(box):
 def publish(p, user_id):
     base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}/"
     urls = [base + urllib.parse.quote(f) for f in media_of(p)]
-    if "video" in p:
+    if p.get("story"):
+        box = call("POST", f"{user_id}/media", media_type="STORIES", image_url=urls[0])["id"]
+    elif "video" in p:
         box = call("POST", f"{user_id}/media", media_type="REELS", video_url=urls[0],
                    share_to_feed="true", caption=p["caption"])["id"]
     elif len(urls) > 1:
@@ -105,7 +107,8 @@ def main():
                 print(f"TEST {p['id']}: würde jetzt gepostet.")
                 continue
             # Schutz vor Doppelposts, falls ein früherer Lauf nach dem Posten abbrach
-            done[p["id"]] = recent.get(p["caption"].strip()) or publish(p, me["user_id"])
+            dup = None if p.get("story") else recent.get(p["caption"].strip())
+            done[p["id"]] = dup or publish(p, me["user_id"])
             STATE.write_text(json.dumps(done, indent=2))
             print(f"{p['id']}: gepostet.")
         except Exception as e:
