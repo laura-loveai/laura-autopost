@@ -1,5 +1,12 @@
 [
   {
+    "id": "winter-cafe",
+    "datum": "2026-12-15 18:30",
+    "bild": "bilder/winter-cafe.jpg",
+    "caption": "Coffee first, Christmas shopping later ☕🎄 Team cappuccino or hot chocolate?\n\n#aimodel #virtualinfluencer #aigenerated #wintervibes",
+    "freigegeben": false
+  },
+  {
     "id": "gym",
     "datum": "2026-12-17 18:30",
     "bild": "bilder/gym.jpg",
