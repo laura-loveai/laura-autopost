@@ -1,0 +1,36 @@
+name: Instagram-Posts
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Nur testen, nichts posten
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fällige Posts veröffentlichen
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: python3 post.py
+      - name: Stand speichern
+        if: always()
+        run: |
+          [ -f posted.json ] || exit 0
+          git config user.name autopost
+          git config user.email autopost@users.noreply.github.com
+          git add posted.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Post-Status aktualisiert"
+          git pull --rebase
+          git push

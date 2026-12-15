@@ -1,1 +1,33 @@
-# laura-autopost
+# Laura Autopost
+
+Postet Bilder automatisch auf @laura_loveai. GitHub prüft stündlich, was fällig ist.
+Es wird nur gepostet, was in `posts.json` auf `"freigegeben": true` steht.
+
+## Einmal einrichten
+
+1. Auf github.com ein **öffentliches** Repository anlegen und alle Dateien hochladen,
+   auch den Ordner `.github`. Er ist auf dem Mac versteckt: Cmd + Shift + Punkt zeigt ihn.
+2. Auf developers.facebook.com eine App anlegen, "Instagram API with Instagram Login"
+   hinzufügen und @laura_loveai verbinden.
+   Rechte: `instagram_business_basic` und `instagram_business_content_publish`.
+3. Im App-Dashboard einen Zugangsschlüssel (Token) erzeugen.
+4. Im Repository: Settings > Secrets and variables > Actions > New repository secret.
+   Name: `IG_TOKEN`, Wert: der Schlüssel. Niemals in eine Datei oder einen Chat schreiben.
+5. Actions > Instagram-Posts > Run workflow. "Nur testen" angehakt lassen.
+   Im Protokoll muss "Verbunden mit @laura_loveai" stehen.
+
+## Jede Woche
+
+1. Bilder als **JPG** in den Ordner `bilder` laden (Hochformat 4:5).
+2. In `posts.json` Datum, Bildname und Caption eintragen. Jede `id` nur einmal verwenden.
+3. `"freigegeben": true` setzen (ohne Anführungszeichen um true).
+
+## Wichtig
+
+- Das Repository ist öffentlich: nur jugendfreie Bilder hochladen, die du auch posten willst.
+- Den Schlüssel etwa alle 50 Tage neu erzeugen und `IG_TOKEN` ersetzen. Er läuft nach 60 Tagen ab.
+- Posts können bis zu etwa einer Stunde später kommen, manchmal noch etwas mehr.
+- Ist ein Post über 24 Stunden zu spät, wird er übersprungen.
+- KI-Kennzeichnung: steht in Bio und Hashtags. Die KI-Markierung von Instagram setzt dieses
+  Programm nicht. Bitte in der App prüfen.
+- Anhalten: Actions > Instagram-Posts > ... > Disable workflow.
