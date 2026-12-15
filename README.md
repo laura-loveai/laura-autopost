@@ -1,6 +1,6 @@
 # Laura Autopost
 
-Postet Bilder automatisch auf @laura_loveai. GitHub prüft stündlich, was fällig ist.
+Postet Bilder automatisch auf @laura_loveai und @lauraloveai (eine Stunde später). GitHub prüft stündlich, was fällig ist.
 Es wird nur gepostet, was in `posts.json` auf `"freigegeben": true` steht.
 
 ## Einmal einrichten
@@ -34,4 +34,5 @@ Storys: Eintrag mit `"story": true`, Bild 9:16 (1080x1920) in `bilder/storys`, C
 - Ist ein Post über 24 Stunden zu spät, wird er übersprungen.
 - KI-Kennzeichnung: steht in Bio und Hashtags. Die KI-Markierung von Instagram setzt dieses
   Programm nicht. Bitte in der App prüfen.
+- Zweites Konto @lauraloveai: Schlüssel als Secret `IG_TOKEN_2`, Status in `posted-lauraloveai.json`.
 - Anhalten: Actions > Instagram-Posts > ... > Disable workflow.

@@ -5,10 +5,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 API = "https://graph.instagram.com/" + os.getenv("IG_API_VERSION", "v26.0")
-ACCOUNT = "laura_loveai"
+ACCOUNT = os.getenv("IG_ACCOUNT", "laura_loveai")
+DELAY = timedelta(minutes=int(os.getenv("DELAY_MIN", "0")))
 TZ = ZoneInfo("Europe/Berlin")
 MAX_LATE = timedelta(hours=24)
-STATE = Path("posted.json")
+STATE = Path(os.getenv("STATE_FILE", "posted.json"))
 
 
 def call(method, path, **params):
@@ -27,7 +28,7 @@ def call(method, path, **params):
 
 def due_posts(posts, done, now):
     for p in posts:
-        when = datetime.strptime(p["datum"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
+        when = datetime.strptime(p["datum"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ) + DELAY
         if p["id"] in done or p.get("freigegeben") is not True or when > now:
             continue
         if now - when > MAX_LATE:
@@ -84,6 +85,9 @@ def publish(p, user_id):
 
 
 def main():
+    if not os.getenv("IG_TOKEN"):
+        print(f"Kein Schlüssel für @{ACCOUNT} hinterlegt, übersprungen.")
+        return 0
     dry = os.getenv("DRY_RUN") == "true"
     posts = json.loads(Path("posts.json").read_text(encoding="utf-8"))
     done = json.loads(STATE.read_text()) if STATE.exists() else {}

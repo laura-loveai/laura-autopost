@@ -10,27 +10,45 @@ on:
         default: true
 permissions:
   contents: write
-concurrency:
-  group: instagram
 jobs:
   post:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - account: laura_loveai
+            token: IG_TOKEN
+            state: posted.json
+            delay: "0"
+          - account: lauraloveai
+            token: IG_TOKEN_2
+            state: posted-lauraloveai.json
+            delay: "60"
+    concurrency:
+      group: instagram-${{ matrix.account }}
     steps:
       - uses: actions/checkout@v4
-      - name: Fällige Posts veröffentlichen
+      - name: Fällige Posts veröffentlichen (@${{ matrix.account }})
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN: ${{ secrets[matrix.token] }}
+          IG_ACCOUNT: ${{ matrix.account }}
+          STATE_FILE: ${{ matrix.state }}
+          DELAY_MIN: ${{ matrix.delay }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
         run: python3 post.py
       - name: Stand speichern
         if: always()
+        env:
+          STATE_FILE: ${{ matrix.state }}
         run: |
-          [ -f posted.json ] || exit 0
+          [ -f "$STATE_FILE" ] || exit 0
           git config user.name autopost
           git config user.email autopost@users.noreply.github.com
-          git add posted.json
+          git add "$STATE_FILE"
           git diff --cached --quiet && exit 0
           git commit -m "Post-Status aktualisiert"
-          git pull --rebase
-          git push
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
