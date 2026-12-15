@@ -36,18 +36,49 @@ def due_posts(posts, done, now):
         yield p
 
 
-def publish(p, user_id):
-    base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}/"
-    box = call("POST", f"{user_id}/media", image_url=base + urllib.parse.quote(p["bild"]),
-               caption=p["caption"])["id"]
-    for _ in range(10):
+def media_of(p):
+    """Dateien eines Posts: "video" (Reel), "bilder" (Karussell) oder "bild"."""
+    return [p["video"]] if "video" in p else p.get("bilder") or [p["bild"]]
+
+
+def check_files(p):
+    files = media_of(p)
+    endings = (".mp4",) if "video" in p else (".jpg", ".jpeg")
+    if len(files) > 10:
+        raise RuntimeError("Höchstens 10 Bilder pro Karussell")
+    for f in files:
+        if not f.lower().endswith(endings) or not Path(f).is_file():
+            raise RuntimeError(f"Datei fehlt oder falsches Format: {f}")
+
+
+def wait_ready(box):
+    status = None
+    for _ in range(20):
         status = call("GET", box, fields="status_code")["status_code"]
         if status == "FINISHED":
-            return call("POST", f"{user_id}/media_publish", creation_id=box)["id"]
+            return
         if status != "IN_PROGRESS":
             break
-        time.sleep(30)
-    raise RuntimeError(f"Bild wurde nicht verarbeitet (Status {status})")
+        time.sleep(15)
+    raise RuntimeError(f"Datei wurde nicht verarbeitet (Status {status})")
+
+
+def publish(p, user_id):
+    base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}/"
+    urls = [base + urllib.parse.quote(f) for f in media_of(p)]
+    if "video" in p:
+        box = call("POST", f"{user_id}/media", media_type="REELS", video_url=urls[0],
+                   share_to_feed="true", caption=p["caption"])["id"]
+    elif len(urls) > 1:
+        children = [call("POST", f"{user_id}/media", image_url=u, is_carousel_item="true")["id"] for u in urls]
+        for c in children:
+            wait_ready(c)
+        box = call("POST", f"{user_id}/media", media_type="CAROUSEL", children=",".join(children),
+                   caption=p["caption"])["id"]
+    else:
+        box = call("POST", f"{user_id}/media", image_url=urls[0], caption=p["caption"])["id"]
+    wait_ready(box)
+    return call("POST", f"{user_id}/media_publish", creation_id=box)["id"]
 
 
 def main():
@@ -69,8 +100,7 @@ def main():
     errors = 0
     for p in due:
         try:
-            if not p["bild"].lower().endswith((".jpg", ".jpeg")) or not Path(p["bild"]).is_file():
-                raise RuntimeError(f"JPG-Datei fehlt: {p['bild']}")
+            check_files(p)
             if dry:
                 print(f"TEST {p['id']}: würde jetzt gepostet.")
                 continue
