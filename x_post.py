@@ -15,7 +15,7 @@ MAX_LATE = timedelta(hours=24)
 PLAN, STATE, TOKEN = Path("posts-x.json"), Path("posted-x.json"), Path("x_token.enc")
 API = "https://api.x.com/2"
 REDIRECT = "https://github.com/laura-loveai/laura-autopost"
-CID, CSEC = os.getenv("X_CLIENT_ID", ""), os.getenv("X_CLIENT_SECRET", "")
+CID, CSEC = os.getenv("X_CLIENT_ID", "").strip(), os.getenv("X_CLIENT_SECRET", "").strip()
 
 
 def fernet():
@@ -34,6 +34,7 @@ def token_call(data):
 
 
 def access_token():
+    print(f"Prüfwerte: Client-ID {hashlib.sha256(CID.encode()).hexdigest()[:8]}, Secret-Länge {len(CSEC)}")
     code = os.getenv("X_CODE", "").strip()
     if code:
         if "code=" in code:  # ganze Rücksprung-Adresse eingefügt
