@@ -15,12 +15,21 @@ a.btn.main{background:linear-gradient(90deg,#d8a7b1,#f3d3c5)}
 a.btn.ghost{background:transparent;color:#f6ece6;border:1.5px solid rgba(246,236,230,.6)}
 a.btn:active{transform:scale(.97)}
 small{display:block;margin-top:34px;opacity:.55;font-size:12px;line-height:1.5}
+.hint{display:none;background:rgba(246,236,230,.12);border:1px solid rgba(246,236,230,.35);border-radius:16px;padding:12px 14px;margin:0 0 22px;font-size:14px;line-height:1.45}
+.hint b{color:#f3d3c5}
 </style></head><body><main>
 <img src="laura.jpg" alt="Laura">
 <h1>Laura Velvet</h1>
+<div class="hint" id="hint">For the best experience tap <b>•••</b> at the top right and choose <b>“Open in external browser”</b>.</div>
 <p class="tag">AI-created ✨ not real, just pretty</p>
 <a class="btn main" href="https://www.fanvue.com/lauralove_ai" rel="noopener">Exclusive content</a>
 <a class="btn" href="https://ig.me/m/laura.velvet.xo" rel="noopener">Collabs</a>
 <a class="btn ghost" href="https://www.instagram.com/laura_loveai/" rel="noopener">My other account @laura_loveai</a>
 <small>Laura is a virtual, AI-generated character.<br>Exclusive content for adults (18+) only.</small>
-</main></body></html>
+</main><script>
+(function(){var ua=navigator.userAgent||"";var inApp=/Instagram|FBAN|FBAV|FB_IAB/i.test(ua);if(!inApp)return;
+document.getElementById("hint").style.display="block";
+if(/Android/i.test(ua)){document.querySelectorAll("a.btn.main").forEach(function(a){var u=a.href.replace(/^https?:\/\//,"");a.href="intent://"+u+"#Intent;scheme=https;end";});}
+})();
+</script>
+</body></html>
