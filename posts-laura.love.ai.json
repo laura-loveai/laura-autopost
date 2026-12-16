@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "post-17-12",
+    "datum": "2026-12-17 18:30",
+    "bild": "bilder/laura.love.ai/post-17-12.jpg",
+    "caption": "Christmas vibes but make it chic 🍷 Red or black for the holidays?\n\n#aimodel #virtualinfluencer #aigenerated #aigirl #holidaylook",
+    "freigegeben": true
+  },
+  {
+    "id": "post-19-12",
+    "datum": "2026-12-19 18:30",
+    "bild": "bilder/laura.love.ai/post-19-12.jpg",
+    "caption": "City lights and a little black dress ✨ Where would you take me tonight?\n\n#aimodel #virtualinfluencer #aigenerated #aigirl #nightout",
+    "freigegeben": true
+  },
+  {
+    "id": "post-21-12",
+    "datum": "2026-12-21 18:30",
+    "bild": "bilder/laura.love.ai/post-21-12.jpg",
+    "caption": "Caught you looking 😏 Jeans or dress, what's your pick?\n\n#aimodel #virtualinfluencer #aigenerated #aigirl #ootd",
+    "freigegeben": true
+  },
+  {
+    "id": "post-23-12",
+    "datum": "2026-12-23 18:30",
+    "bild": "bilder/laura.love.ai/post-23-12.jpg",
+    "caption": "Unwrapping the holiday season early 🎁 What's on your wishlist?\n\n#aimodel #virtualinfluencer #aigenerated #aigirl #christmasvibes",
+    "freigegeben": true
+  },
+  {
+    "id": "story-17-12",
+    "datum": "2026-12-17 12:00",
+    "bild": "bilder/laura.love.ai/storys/st-17-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-18-12",
+    "datum": "2026-12-18 12:00",
+    "bild": "bilder/laura.love.ai/storys/st-18-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-19-12",
+    "datum": "2026-12-19 12:00",
+    "bild": "bilder/laura.love.ai/storys/st-19-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-20-12",
+    "datum": "2026-12-20 12:00",
+    "bild": "bilder/laura.love.ai/storys/st-20-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-21-12",
+    "datum": "2026-12-21 12:00",
+    "bild": "bilder/laura.love.ai/storys/st-21-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-22-12",
+    "datum": "2026-12-22 12:00",
+    "bild": "bilder/laura.love.ai/storys/st-22-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-23-12",
+    "datum": "2026-12-23 12:00",
+    "bild": "bilder/laura.love.ai/storys/st-23-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  }
+]
