@@ -37,3 +37,7 @@ Storys: Eintrag mit `"story": true`, Bild 9:16 (1080x1920) in `bilder/storys`, C
 - Zweites Konto @laura.velvet.xo (früher @laura.love.ai, Dateinamen bleiben): eigener Plan in `posts-laura.love.ai.json` (gleicher Aufbau wie `posts.json`), Bilder in `bilder/laura.love.ai/`,
   Schlüssel als Secret `LAURANEW`, Status in `posted-laura.love.ai.json`. Nie dieselben Bilder oder Texte wie bei @laura_loveai verwenden.
 - Anhalten: Actions > Instagram-Posts > ... > Disable workflow.
+
+## X (Twitter)
+
+Plan in `posts-x.json` (Felder: id, datum, text, bild oder bilder (max. 4), freigegeben), Bilder in `bilder/x/`. Secrets: `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`. Workflow „X-Posts“, Status in `posted-x.json`. Posts werden als KI-Inhalt (made_with_ai) gekennzeichnet; „Medien als sensibel kennzeichnen“ im X-Profil einschalten.

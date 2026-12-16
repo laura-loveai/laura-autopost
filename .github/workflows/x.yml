@@ -1,0 +1,40 @@
+name: X-Posts
+on:
+  schedule:
+    - cron: "12,27,42,57 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Nur testen, nichts posten
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: x-posts
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests-oauthlib
+      - name: Fällige X-Posts veröffentlichen
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: python3 x_post.py
+      - name: Stand speichern
+        if: always()
+        run: |
+          [ -f posted-x.json ] || exit 0
+          git config user.name autopost
+          git config user.email autopost@users.noreply.github.com
+          git add posted-x.json
+          git diff --cached --quiet && exit 0
+          git commit -m "X-Status aktualisiert"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
