@@ -40,4 +40,4 @@ Storys: Eintrag mit `"story": true`, Bild 9:16 (1080x1920) in `bilder/storys`, C
 
 ## X (Twitter)
 
-Plan in `posts-x.json` (Felder: id, datum, text, bild oder bilder (max. 4), freigegeben), Bilder in `bilder/x/`. Secrets: `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`. Workflow „X-Posts“, Status in `posted-x.json`. Posts werden als KI-Inhalt (made_with_ai) gekennzeichnet; „Medien als sensibel kennzeichnen“ im X-Profil einschalten.
+Plan in `posts-x.json` (Felder: id, datum, text, bild oder bilder (max. 4), freigegeben), Bilder in `bilder/x/`. Anmeldung per OAuth 2.0 mit PKCE: Secrets `X_CLIENT_ID`, `X_CLIENT_SECRET`, Rücksprung-Adresse https://github.com/laura-loveai/laura-autopost. Der Refresh-Token liegt nur verschlüsselt in `x_token.enc` und wird bei jedem Lauf erneuert. Workflow „X-Posts“, Status in `posted-x.json`. Posts werden als KI-Inhalt (made_with_ai) gekennzeichnet; „Medien als sensibel kennzeichnen“ im X-Profil einschalten.

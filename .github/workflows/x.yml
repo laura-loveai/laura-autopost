@@ -8,6 +8,12 @@ on:
         description: Nur testen, nichts posten
         type: boolean
         default: true
+      code:
+        description: Nur für die Erstanmeldung (Code oder ganze Rücksprung-Adresse)
+        required: false
+      verifier:
+        description: Nur für die Erstanmeldung (Prüfwert)
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -18,22 +24,22 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests-oauthlib
+      - run: pip install -q requests cryptography
       - name: Fällige X-Posts veröffentlichen
         env:
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_CODE: ${{ inputs.code }}
+          X_VERIFIER: ${{ inputs.verifier }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
         run: python3 x_post.py
       - name: Stand speichern
         if: always()
         run: |
-          [ -f posted-x.json ] || exit 0
+          [ -f posted-x.json ] || [ -f x_token.enc ] || exit 0
           git config user.name autopost
           git config user.email autopost@users.noreply.github.com
-          git add posted-x.json
+          git add posted-x.json x_token.enc 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "X-Status aktualisiert"
           for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep 10; done

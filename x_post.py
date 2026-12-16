@@ -1,19 +1,50 @@
-"""Postet freigegebene, fällige Beiträge aus posts-x.json auf X (Bild + Text), als KI-Inhalt gekennzeichnet."""
-import json, os, sys
+"""Postet freigegebene, fällige Beiträge aus posts-x.json auf X (OAuth 2.0 mit PKCE).
+
+Der Refresh-Token liegt nur verschlüsselt in x_token.enc (Schlüssel aus X_CLIENT_SECRET abgeleitet)
+und wird bei jedem Lauf erneuert. Erstanmeldung: Workflow „X-Posts“ mit den Eingaben code und verifier.
+"""
+import base64, hashlib, json, os, sys
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from requests_oauthlib import OAuth1Session
+import requests
+from cryptography.fernet import Fernet
 
 TZ = ZoneInfo("Europe/Berlin")
 MAX_LATE = timedelta(hours=24)
-PLAN, STATE = Path("posts-x.json"), Path("posted-x.json")
+PLAN, STATE, TOKEN = Path("posts-x.json"), Path("posted-x.json"), Path("x_token.enc")
 API = "https://api.x.com/2"
+REDIRECT = "https://github.com/laura-loveai/laura-autopost"
+CID, CSEC = os.getenv("X_CLIENT_ID", ""), os.getenv("X_CLIENT_SECRET", "")
 
 
-def session():
-    return OAuth1Session(os.environ["X_API_KEY"], os.environ["X_API_SECRET"],
-                         os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_SECRET"])
+def fernet():
+    return Fernet(base64.urlsafe_b64encode(hashlib.sha256(("laura-x:" + CSEC).encode()).digest()))
+
+
+def token_call(data):
+    r = requests.post(f"{API}/oauth2/token", data=data, auth=(CID, CSEC), timeout=30)
+    if r.status_code >= 300:
+        raise RuntimeError(f"Token: X meldet {r.status_code}: {r.text[:300]}")
+    t = r.json()
+    if "refresh_token" not in t:
+        raise RuntimeError("Kein Refresh-Token erhalten (Scope offline.access fehlt?)")
+    TOKEN.write_bytes(fernet().encrypt(t["refresh_token"].encode()))
+    return t["access_token"]
+
+
+def access_token():
+    code = os.getenv("X_CODE", "").strip()
+    if code:
+        if "code=" in code:  # ganze Rücksprung-Adresse eingefügt
+            code = code.split("code=")[1].split("&")[0]
+        print("Erstanmeldung: tausche Code gegen Token.")
+        return token_call({"grant_type": "authorization_code", "code": code, "redirect_uri": REDIRECT,
+                           "code_verifier": os.environ["X_VERIFIER"].strip(), "client_id": CID})
+    if not TOKEN.exists():
+        raise RuntimeError("Noch keine Anmeldung bei X (x_token.enc fehlt).")
+    refresh = fernet().decrypt(TOKEN.read_bytes()).decode()
+    return token_call({"grant_type": "refresh_token", "refresh_token": refresh, "client_id": CID})
 
 
 def check(r, what):
@@ -23,20 +54,23 @@ def check(r, what):
 
 
 def main():
-    if not os.getenv("X_API_KEY"):
+    if not (CID and CSEC):
         print("Keine X-Schlüssel hinterlegt, übersprungen.")
         return 0
-    dry = os.getenv("DRY_RUN") == "true"
-    x = session()
-    me = check(x.get(f"{API}/users/me"), "Anmeldung")["data"]
-    print(f"Verbunden mit X @{me['username']}.")
     plan = json.loads(PLAN.read_text(encoding="utf-8")) if PLAN.exists() else []
     done = json.loads(STATE.read_text()) if STATE.exists() else {}
-    now, errors = datetime.now(TZ), 0
-    for p in plan:
+    now, dry = datetime.now(TZ), os.getenv("DRY_RUN") == "true"
+    due = [p for p in plan if p["id"] not in done and p.get("freigegeben") is True
+           and datetime.strptime(p["datum"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ) <= now]
+    if not due and not dry and not os.getenv("X_CODE"):
+        print("Nichts fällig.")
+        return 0
+    h = {"Authorization": "Bearer " + access_token()}
+    me = check(requests.get(f"{API}/users/me", headers=h, timeout=30), "Anmeldung")["data"]
+    print(f"Verbunden mit X @{me['username']}. Fällig: {len(due)}")
+    errors = 0
+    for p in due:
         when = datetime.strptime(p["datum"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
-        if p["id"] in done or p.get("freigegeben") is not True or when > now:
-            continue
         if now - when > MAX_LATE:
             print(f"{p['id']}: über 24 Stunden zu spät, übersprungen.")
             continue
@@ -51,13 +85,13 @@ def main():
             ids = []
             for b in bilder[:4]:
                 with open(b, "rb") as f:
-                    r = check(x.post(f"{API}/media/upload", files={"media": f},
-                                     data={"media_category": "tweet_image"}), "Bild-Upload")
+                    r = check(requests.post(f"{API}/media/upload", headers=h, files={"media": f},
+                                            data={"media_category": "tweet_image"}, timeout=120), "Bild-Upload")
                 ids.append(r["data"]["id"])
             body = {"text": p["text"], "made_with_ai": True}
             if ids:
                 body["media"] = {"media_ids": ids}
-            r = check(x.post(f"{API}/tweets", json=body), "Post")
+            r = check(requests.post(f"{API}/tweets", headers=h, json=body, timeout=30), "Post")
             done[p["id"]] = r["data"]["id"]
             STATE.write_text(json.dumps(done, indent=2))
             print(f"{p['id']}: gepostet.")
