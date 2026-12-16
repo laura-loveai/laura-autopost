@@ -24,7 +24,7 @@ jobs:
             state: posted.json
             posts: posts.json
             delay: "0"
-          - account: laura.love.ai
+          - account: laura.velvet.xo
             token: LAURANEW
             state: posted-laura.love.ai.json
             posts: posts-laura.love.ai.json
