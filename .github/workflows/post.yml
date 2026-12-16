@@ -22,11 +22,13 @@ jobs:
           - account: laura_loveai
             token: IG_TOKEN
             state: posted.json
+            posts: posts.json
             delay: "0"
           - account: laura.love.ai
             token: LAURANEW
             state: posted-laura.love.ai.json
-            delay: "60"
+            posts: posts-laura.love.ai.json
+            delay: "0"
     concurrency:
       group: instagram-${{ matrix.account }}
     steps:
@@ -36,6 +38,7 @@ jobs:
           IG_TOKEN: ${{ secrets[matrix.token] }}
           IG_ACCOUNT: ${{ matrix.account }}
           STATE_FILE: ${{ matrix.state }}
+          POSTS_FILE: ${{ matrix.posts }}
           DELAY_MIN: ${{ matrix.delay }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
         run: python3 post.py

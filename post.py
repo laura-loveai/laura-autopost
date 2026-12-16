@@ -1,4 +1,4 @@
-"""Postet freigegebene, fällige Bilder aus posts.json über die offizielle Instagram-API."""
+"""Postet freigegebene, fällige Bilder aus dem Postingplan des Kontos über die offizielle Instagram-API."""
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -10,6 +10,7 @@ DELAY = timedelta(minutes=int(os.getenv("DELAY_MIN", "0")))
 TZ = ZoneInfo("Europe/Berlin")
 MAX_LATE = timedelta(hours=24)
 STATE = Path(os.getenv("STATE_FILE", "posted.json"))
+PLAN = Path(os.getenv("POSTS_FILE", "posts.json"))
 
 
 def call(method, path, **params):
@@ -89,7 +90,7 @@ def main():
         print(f"Kein Schlüssel für @{ACCOUNT} hinterlegt, übersprungen.")
         return 0
     dry = os.getenv("DRY_RUN") == "true"
-    posts = json.loads(Path("posts.json").read_text(encoding="utf-8"))
+    posts = json.loads(PLAN.read_text(encoding="utf-8"))
     done = json.loads(STATE.read_text()) if STATE.exists() else {}
     due = list(due_posts(posts, done, datetime.now(TZ)))
     if not due and not dry:
