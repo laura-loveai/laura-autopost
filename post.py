@@ -69,7 +69,10 @@ def publish(p, user_id):
     base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}/"
     urls = [base + urllib.parse.quote(f) for f in media_of(p)]
     if p.get("story"):
-        box = call("POST", f"{user_id}/media", media_type="STORIES", image_url=urls[0])["id"]
+        if "video" in p:
+            box = call("POST", f"{user_id}/media", media_type="STORIES", video_url=urls[0])["id"]
+        else:
+            box = call("POST", f"{user_id}/media", media_type="STORIES", image_url=urls[0])["id"]
     elif "video" in p:
         box = call("POST", f"{user_id}/media", media_type="REELS", video_url=urls[0],
                    share_to_feed="true", caption=p["caption"])["id"]
