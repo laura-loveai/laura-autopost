@@ -23,9 +23,9 @@ jobs:
             token: IG_TOKEN
             state: posted.json
             delay: "0"
-          - account: lauraloveai
+          - account: laura.love.ai
             token: IG_TOKEN_2
-            state: posted-lauraloveai.json
+            state: posted-laura.love.ai.json
             delay: "60"
     concurrency:
       group: instagram-${{ matrix.account }}
