@@ -24,7 +24,7 @@ jobs:
             state: posted.json
             delay: "0"
           - account: laura.love.ai
-            token: IG_TOKEN_2
+            token: LAURANEW
             state: posted-laura.love.ai.json
             delay: "60"
     concurrency:

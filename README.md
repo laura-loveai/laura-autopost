@@ -34,5 +34,5 @@ Storys: Eintrag mit `"story": true`, Bild 9:16 (1080x1920) in `bilder/storys`, C
 - Ist ein Post über 24 Stunden zu spät, wird er übersprungen.
 - KI-Kennzeichnung: steht in Bio und Hashtags. Die KI-Markierung von Instagram setzt dieses
   Programm nicht. Bitte in der App prüfen.
-- Zweites Konto @laura.love.ai: Schlüssel als Secret `IG_TOKEN_2`, Status in `posted-laura.love.ai.json`.
+- Zweites Konto @laura.love.ai: Schlüssel als Secret `LAURANEW`, Status in `posted-laura.love.ai.json`.
 - Anhalten: Actions > Instagram-Posts > ... > Disable workflow.
