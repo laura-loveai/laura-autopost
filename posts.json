@@ -18,6 +18,30 @@
     "freigegeben": true
   },
   {
+    "id": "story-16-12",
+    "datum": "2026-12-16 12:00",
+    "bild": "bilder/storys/st-16-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-17-12",
+    "datum": "2026-12-17 12:00",
+    "bild": "bilder/storys/st-17-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "sprech-17-12",
+    "datum": "2026-12-17 18:00",
+    "video": "bilder/laura.love.ai/storys/sprech-16-12.mp4",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "gym",
     "datum": "2026-12-17 18:30",
     "caption": "Even AI girls don't skip leg day 💪 What's your workout today?\n\n#aimodel #virtualinfluencer #aigenerated #gymmotivation",
@@ -27,6 +51,30 @@
       "bilder/gym-2.jpg",
       "bilder/gym-3.jpg"
     ]
+  },
+  {
+    "id": "story-18-12",
+    "datum": "2026-12-18 12:00",
+    "bild": "bilder/storys/st-18-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-19-12",
+    "datum": "2026-12-19 12:00",
+    "bild": "bilder/storys/st-19-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-20-12",
+    "datum": "2026-12-20 12:00",
+    "bild": "bilder/storys/st-20-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
   },
   {
     "id": "rotes-kleid",
@@ -40,11 +88,43 @@
     ]
   },
   {
+    "id": "story-21-12",
+    "datum": "2026-12-21 12:00",
+    "bild": "bilder/storys/st-21-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-22-12",
+    "datum": "2026-12-22 12:00",
+    "bild": "bilder/storys/st-22-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "weihnachtsmarkt",
     "datum": "2026-12-22 18:30",
     "bild": "bilder/weihnachtsmarkt.jpg",
     "caption": "Came for the lights, stayed for the waffles ✨\n\n#aimodel #virtualinfluencer #aigenerated #christmasmarket",
     "freigegeben": false
+  },
+  {
+    "id": "story-23-12",
+    "datum": "2026-12-23 12:00",
+    "bild": "bilder/storys/st-23-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-24-12",
+    "datum": "2026-12-24 12:00",
+    "bild": "bilder/storys/st-24-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
   },
   {
     "id": "weihnachtsbaum",
@@ -54,11 +134,51 @@
     "freigegeben": false
   },
   {
+    "id": "story-25-12",
+    "datum": "2026-12-25 12:00",
+    "bild": "bilder/storys/st-25-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-26-12",
+    "datum": "2026-12-26 12:00",
+    "bild": "bilder/storys/st-26-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-27-12",
+    "datum": "2026-12-27 12:00",
+    "bild": "bilder/storys/st-27-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "sofa-sonntag",
     "datum": "2026-12-27 18:30",
     "bild": "bilder/sofa-sonntag.jpg",
     "caption": "Officially doing nothing until January 😴 What are you watching?\n\n#aimodel #virtualinfluencer #aigenerated #cozyseason",
     "freigegeben": false
+  },
+  {
+    "id": "story-28-12",
+    "datum": "2026-12-28 12:00",
+    "bild": "bilder/storys/st-28-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-29-12",
+    "datum": "2026-12-29 12:00",
+    "bild": "bilder/storys/st-29-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
   },
   {
     "id": "winterspaziergang",
@@ -101,117 +221,5 @@
     "bild": "bilder/wellness.jpg",
     "caption": "Sunday reset 🤍 How do you recharge?\n\n#aimodel #virtualinfluencer #aigenerated #selfcaresunday",
     "freigegeben": false
-  },
-  {
-    "id": "story-16-12",
-    "datum": "2026-12-16 12:00",
-    "bild": "bilder/storys/st-16-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-17-12",
-    "datum": "2026-12-17 12:00",
-    "bild": "bilder/storys/st-17-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-18-12",
-    "datum": "2026-12-18 12:00",
-    "bild": "bilder/storys/st-18-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-19-12",
-    "datum": "2026-12-19 12:00",
-    "bild": "bilder/storys/st-19-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-20-12",
-    "datum": "2026-12-20 12:00",
-    "bild": "bilder/storys/st-20-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-21-12",
-    "datum": "2026-12-21 12:00",
-    "bild": "bilder/storys/st-21-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-22-12",
-    "datum": "2026-12-22 12:00",
-    "bild": "bilder/storys/st-22-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-23-12",
-    "datum": "2026-12-23 12:00",
-    "bild": "bilder/storys/st-23-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-24-12",
-    "datum": "2026-12-24 12:00",
-    "bild": "bilder/storys/st-24-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-25-12",
-    "datum": "2026-12-25 12:00",
-    "bild": "bilder/storys/st-25-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-26-12",
-    "datum": "2026-12-26 12:00",
-    "bild": "bilder/storys/st-26-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-27-12",
-    "datum": "2026-12-27 12:00",
-    "bild": "bilder/storys/st-27-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-28-12",
-    "datum": "2026-12-28 12:00",
-    "bild": "bilder/storys/st-28-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
-  },
-  {
-    "id": "story-29-12",
-    "datum": "2026-12-29 12:00",
-    "bild": "bilder/storys/st-29-12.jpg",
-    "caption": "",
-    "story": true,
-    "freigegeben": true
   }
 ]
