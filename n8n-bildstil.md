@@ -1,0 +1,59 @@
+# Bildstil für Laura (Anleitung für n8n)
+
+## Die Figur
+- **Laura ist eine KI-Persona.** Sie wird immer mit dem Mage-Charakter **@laura2-0zkz** („Laura2“) erzeugt, damit das Gesicht auf jedem Bild gleich bleibt. Nicht verwenden: den Charakter @laura-u1h2.
+- **Aussehen:**
+  - erwachsene Frau, etwa Mitte 20
+  - lange, wellige, honigblonde Haare
+  - natürliches bis leicht glamouröses Make-up
+  - kurvige Sanduhrfigur mit **voller, großer Oberweite** und schmaler Taille
+- **Bildwirkung:** fotorealistisch, wie mit einem guten Smartphone oder einer Kamera aufgenommen. Warmes, weiches Licht und echte Orte wie Hotel, Rooftop, Café, Strand, Wohnung oder Bar.
+- **Mage-Einstellungen:**
+  - Bilder: Modell `mango-v4`, Auflösung 2K
+  - Videos: Modell `plum-fast`, 768P, 6–8 Sekunden, Format 9:16
+  - Das Guthaben (Gems) sparsam einsetzen.
+
+### Grund-Prompt (immer davor)
+> Photorealistic smartphone photo of @laura2-0zkz, adult woman, same face, long wavy honey-blonde hair, natural glam makeup.
+
+### Figur-Zusatz (immer dahinter)
+> She has a voluptuous hourglass figure with a full, large bust and a slim waist; outfit is form-fitting and shows cleavage. Clothed, nothing see-through, no nudity.
+
+## Instagram (@laura_loveai und @laura.velvet.xo)
+- **Meistens sexy:** figurbetonte Kleider, Tops mit Ausschnitt, Bikini am Strand oder Pool. Ab und zu eine Pose von hinten mit Blick über die Schulter.
+- **Etwa jedes 4. Bild** hochgeschlossen oder gemütlich, zum Beispiel Rollkragenkleid oder Strick am Kamin. Auch diese Kleidung ist figurbetont.
+- **Reels:** immer sexy angezogen und mit Ausschnitt. Laura tanzt, läuft auf die Kamera zu, steigt aus dem Auto oder Ähnliches.
+- **Sprech-Storys:** Selfie-Video, in dem Laura 1–2 kurze Sätze auf Englisch sagt, mit warmer, freundlicher Stimme. Sie ist dabei sexy angezogen.
+- **Formate:**
+  - Feed-Beitrag: 4:5, 1440×1800
+  - Story: 9:16, 1080×1920, unten ein weißes Pillen-Label mit „More of me · link in bio“ (Schrift DM Sans)
+  - Reel: 9:16
+- **Captions:** auf Englisch, kurz, mit einer Frage an die Follower. Dazu die Hashtags `#aimodel #virtualinfluencer #aigenerated #aigirl`.
+- **Feed-Posts und Reels sind auf beiden Konten immer verschieden.** Storys dürfen auf beiden Konten gleich sein.
+- **Einmal pro Woche ein Fanvue-Teaser:** ein Bild, das zum Fanvue-Shooting der Woche passt (gleicher Ort, gleiches Thema), aber Instagram-tauglich angezogen. Caption zum Beispiel: „The rest of this shoot is on my page ⬇️“.
+
+## X (@Lauravel00)
+- Etwas freizügiger als Instagram: Dessous-Sets aus Spitze oder Satin, Bikini, Bodysuit, verführerische Posen auf Bett, Sofa, Yacht oder Pool.
+- Formate 4:5 oder 1:1, kurze und freche Texte auf Englisch, höchstens 1–2 Hashtags. Der Fanvue-Link oder die Landingpage darf in den Text.
+
+## Fanvue
+- Bekleidet, aber am freizügigsten: Dessous, Bikini, Body. Immer andere Bilder als auf Instagram.
+- Format 4:5. Die Titelbilder sind quer, 2160×896.
+- Nacktbilder macht Lara selbst, sie werden nie automatisch erzeugt.
+
+## Immer verboten (alle Plattformen bei automatischer Erstellung)
+- Nacktheit, auch nicht zensiert oder verdeckt
+- durchsichtige Stoffe, explizite oder sexuelle Posen
+- jünger wirkende Darstellung: Laura ist immer klar erwachsen
+- **Auf Instagram nie diese Wörter:** nude, naked, 18+, spicy, uncensored, OF, Fanvue, „DM for more“. Auch kein 🍑 oder 🔥 zusammen mit einem Hinweis auf den Link.
+- Laura bleibt als KI gekennzeichnet: „AI-created“ in der Bio, #aigenerated in der Caption, auf X mit dem Hinweis „Made with AI“.
+
+## Qualitätskontrolle vor dem Posten
+Jedes Bild ansehen und nur posten, wenn alles passt:
+- Das Gesicht ist das gleiche wie auf den anderen Laura-Bildern.
+- Hände und Finger sind normal.
+- Es gibt keinen verzerrten Text im Bild.
+- Die Figur passt (volle Oberweite).
+- Die Regeln oben sind eingehalten.
+
+Bei Fehlern neu erzeugen.
