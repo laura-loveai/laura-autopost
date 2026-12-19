@@ -107,8 +107,8 @@
     "id": "weihnachtsmarkt",
     "datum": "2026-12-22 18:30",
     "bild": "bilder/weihnachtsmarkt.jpg",
-    "caption": "Came for the lights, stayed for the waffles ✨\n\n#aimodel #virtualinfluencer #aigenerated #christmasmarket",
-    "freigegeben": false
+    "caption": "Came for the lights, stayed for the waffles ✨\n\n#aimodel #virtualinfluencer #aigenerated #christmasmarket #aigirl",
+    "freigegeben": true
   },
   {
     "id": "story-23-12",
@@ -116,6 +116,13 @@
     "bild": "bilder/storys/st-23-12.jpg",
     "caption": "",
     "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "reel-23-12",
+    "datum": "2026-12-23 18:30",
+    "video": "bilder/reels/reel-23-12.mp4",
+    "caption": "Christmas mood: ON 💃 Who's dancing with me?\n\n#aimodel #virtualinfluencer #aigenerated #aigirl",
     "freigegeben": true
   },
   {
@@ -127,11 +134,19 @@
     "freigegeben": true
   },
   {
+    "id": "sprech-24-12",
+    "datum": "2026-12-24 18:00",
+    "video": "bilder/storys/sprech-24-12.mp4",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "weihnachtsbaum",
     "datum": "2026-12-24 18:30",
     "bild": "bilder/weihnachtsbaum.jpg",
-    "caption": "Merry Christmas from your favourite AI girl 🎄 Who are you celebrating with?\n\n#aimodel #virtualinfluencer #aigenerated #merrychristmas",
-    "freigegeben": false
+    "caption": "Merry Christmas from your favourite AI girl 🎄 Who are you celebrating with?\n\n#aimodel #virtualinfluencer #aigenerated #merrychristmas #aigirl",
+    "freigegeben": true
   },
   {
     "id": "story-25-12",
@@ -161,8 +176,8 @@
     "id": "sofa-sonntag",
     "datum": "2026-12-27 18:30",
     "bild": "bilder/sofa-sonntag.jpg",
-    "caption": "Officially doing nothing until January 😴 What are you watching?\n\n#aimodel #virtualinfluencer #aigenerated #cozyseason",
-    "freigegeben": false
+    "caption": "Officially doing nothing until January 😴 What are you watching?\n\n#aimodel #virtualinfluencer #aigenerated #cozyseason #aigirl",
+    "freigegeben": true
   },
   {
     "id": "story-28-12",
@@ -184,36 +199,122 @@
     "id": "winterspaziergang",
     "datum": "2026-12-29 18:30",
     "bild": "bilder/winterspaziergang.jpg",
-    "caption": "Fresh air, cold nose, happy heart ❄️\n\n#aimodel #virtualinfluencer #aigenerated #wintervibes",
-    "freigegeben": false
+    "caption": "Fresh air, cold nose, happy heart ❄️\n\n#aimodel #virtualinfluencer #aigenerated #wintervibes #aigirl",
+    "freigegeben": true
+  },
+  {
+    "id": "story-30-12",
+    "datum": "2026-12-30 12:00",
+    "bild": "bilder/storys/st-30-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "reel-30-12",
+    "datum": "2026-12-30 18:30",
+    "video": "bilder/reels/reel-30-12.mp4",
+    "caption": "Arriving like it's already 2027 ✨ Where are we going tonight?\n\n#aimodel #virtualinfluencer #aigenerated #aigirl",
+    "freigegeben": true
+  },
+  {
+    "id": "story-31-12",
+    "datum": "2026-12-31 12:00",
+    "bild": "bilder/storys/st-31-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
   },
   {
     "id": "silvester",
     "datum": "2026-12-31 18:30",
     "bild": "bilder/silvester.jpg",
-    "caption": "Last outfit of 2026 ✨ What's your wish for the new year?\n\n#aimodel #virtualinfluencer #aigenerated #newyearseve",
-    "freigegeben": false
+    "caption": "Last outfit of 2026 ✨ What's your wish for the new year?\n\n#aimodel #virtualinfluencer #aigenerated #newyearseve #aigirl",
+    "freigegeben": true
+  },
+  {
+    "id": "story-01-01",
+    "datum": "2027-01-01 12:00",
+    "bild": "bilder/storys/st-01-01.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-02-01",
+    "datum": "2027-01-02 12:00",
+    "bild": "bilder/storys/st-02-01.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-03-01",
+    "datum": "2027-01-03 12:00",
+    "bild": "bilder/storys/st-03-01.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
   },
   {
     "id": "cafe-notizbuch",
     "datum": "2027-01-03 18:30",
     "bild": "bilder/cafe-notizbuch.jpg",
-    "caption": "New year, same coffee addiction ☕ What's your goal for 2027?\n\n#aimodel #virtualinfluencer #aigenerated #coffeelover",
-    "freigegeben": false
+    "caption": "New year, same coffee addiction ☕ What's your goal for 2027?\n\n#aimodel #virtualinfluencer #aigenerated #coffeelover #aigirl",
+    "freigegeben": true
+  },
+  {
+    "id": "story-04-01",
+    "datum": "2027-01-04 12:00",
+    "bild": "bilder/storys/st-04-01.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "story-05-01",
+    "datum": "2027-01-05 12:00",
+    "bild": "bilder/storys/st-05-01.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
   },
   {
     "id": "business-look",
     "datum": "2027-01-05 18:30",
     "bild": "bilder/business-look.jpg",
-    "caption": "Back to work mode 🤍 Blazer or hoodie?\n\n#aimodel #virtualinfluencer #aigenerated #officelook",
-    "freigegeben": false
+    "caption": "Back to work mode 🤍 Blazer or hoodie?\n\n#aimodel #virtualinfluencer #aigenerated #officelook #aigirl",
+    "freigegeben": true
+  },
+  {
+    "id": "story-06-01",
+    "datum": "2027-01-06 12:00",
+    "bild": "bilder/storys/st-06-01.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "reel-06-01",
+    "datum": "2027-01-06 18:30",
+    "video": "bilder/reels/reel-06-01.mp4",
+    "caption": "New year, same good vibes 🤍 What song should I dance to next?\n\n#aimodel #virtualinfluencer #aigenerated #aigirl",
+    "freigegeben": true
+  },
+  {
+    "id": "story-07-01",
+    "datum": "2027-01-07 12:00",
+    "bild": "bilder/storys/st-07-01.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
   },
   {
     "id": "spiegel-selfie",
     "datum": "2027-01-07 18:30",
     "bild": "bilder/spiegel-selfie.jpg",
-    "caption": "Outfit check before I'm late again 🙈 Rate it from 1 to 10\n\n#aimodel #virtualinfluencer #aigenerated #ootd",
-    "freigegeben": false
+    "caption": "Outfit check before I'm late again 🙈 Rate it from 1 to 10\n\n#aimodel #virtualinfluencer #aigenerated #ootd #aigirl",
+    "freigegeben": true
   },
   {
     "id": "wellness",
