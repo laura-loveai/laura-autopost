@@ -39,7 +39,7 @@
 ## Fanvue
 - Bekleidet, aber am freizügigsten: Dessous, Bikini, Body. Immer andere Bilder als auf Instagram.
 - Format 4:5. Die Titelbilder sind quer, 2160×896.
-- Nacktbilder macht Lara selbst, sie werden nie automatisch erzeugt.
+- Nacktbilder macht die Betreiberin selbst, sie werden nie automatisch erzeugt.
 
 ## Immer verboten (alle Plattformen bei automatischer Erstellung)
 - Nacktheit, auch nicht zensiert oder verdeckt
