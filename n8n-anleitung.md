@@ -10,7 +10,7 @@ n8n veröffentlicht die geplanten Instagram-Beiträge, Storys und Reels für zwe
 | @laura_loveai | `posts.json` | `posted.json` | Instagram-Token von @laura_loveai (GitHub-Secret `IG_TOKEN`) |
 | @laura.velvet.xo | `posts-laura.love.ai.json` | `posted-laura.love.ai.json` | Instagram-Token von @laura.velvet.xo (GitHub-Secret `LAURANEW`) |
 
-Die Tokens trägt Lara selbst in n8n ein. Sie gehören nie in einen Chat oder in einen Workflow als Klartext.
+Die Tokens trägt die Betreiberin selbst in n8n ein. Sie gehören nie in einen Chat oder in einen Workflow als Klartext.
 
 ## Aufbau eines Plan-Eintrags
 Jede Plan-Datei ist eine JSON-Liste mit Einträgen wie diesem:
@@ -33,7 +33,7 @@ Jede Plan-Datei ist eine JSON-Liste mit Einträgen wie diesem:
    - `freigegeben` ist `true`,
    - seine `id` steht noch nicht in der Status-Datei,
    - `datum` liegt in der Vergangenheit,
-   - `datum` ist höchstens 24 Stunden her. Ältere Einträge überspringen und Lara melden.
+   - `datum` ist höchstens 24 Stunden her. Ältere Einträge überspringen und der Betreiberin melden.
 3. Prüfen, dass das Token zum richtigen Konto gehört: `GET https://graph.instagram.com/v26.0/me?fields=user_id,username`. Der `username` muss genau zum Konto passen, sonst abbrechen.
 4. **Schutz vor Doppelposts** (nicht bei Storys):
    - Die letzten 25 Beiträge holen: `GET /me/media?fields=id,caption&limit=25`.
@@ -49,18 +49,18 @@ Jede Plan-Datei ist eine JSON-Liste mit Einträgen wie diesem:
      3. Dann `media_type=CAROUSEL`, `children=<IDs mit Komma>`, `caption=<caption>` senden.
 6. **Warten, bis der Container fertig ist:**
    - Alle 15 Sekunden `GET /{container_id}?fields=status_code` abfragen, höchstens 20 Mal.
-   - Erst bei `FINISHED` weitermachen. Bei `ERROR` abbrechen und Lara melden.
+   - Erst bei `FINISHED` weitermachen. Bei `ERROR` abbrechen und der Betreiberin melden.
 7. **Veröffentlichen:** `POST /{user_id}/media_publish` mit `creation_id=<container_id>`. Die Antwort enthält die Beitrags-ID.
 8. **Status speichern:**
    - In die Status-Datei `"<id>": "<Beitrags-ID>"` eintragen.
    - Die Datei per GitHub-API zurück ins Repository schreiben: `PUT /repos/laura-loveai/laura-autopost/contents/<Status-Datei>`, mit dem aktuellen `sha` der Datei und einem Base64-kodierten Inhalt.
    - Dafür braucht n8n ein GitHub-Token mit Schreibrecht auf dieses Repository.
    - Die Status-Datei ist wichtig: Ohne sie würde der Beitrag doppelt gepostet, und Claude sieht daran, was schon online ist.
-9. Einträge nacheinander abarbeiten, nicht gleichzeitig. Ein Fehler bei einem Eintrag darf die anderen nicht stoppen. Bei Fehlern Lara benachrichtigen, mit der Fehlermeldung von Instagram.
+9. Einträge nacheinander abarbeiten, nicht gleichzeitig. Ein Fehler bei einem Eintrag darf die anderen nicht stoppen. Bei Fehlern die Betreiberin benachrichtigen, mit der Fehlermeldung von Instagram.
 
 ## Wichtig beim Umstieg
 - **Nicht doppelt posten:** Im Repository läuft noch der GitHub-Workflow „Instagram-Posts“ (`.github/workflows/post.yml`), der dieselben Plan-Dateien postet.
-  - Sobald n8n erfolgreich getestet ist, muss dieser Workflow deaktiviert werden: GitHub → Actions → „Instagram-Posts“ → „…“ → „Disable workflow“. Lara oder Claude kann das machen.
+  - Sobald n8n erfolgreich getestet ist, muss dieser Workflow deaktiviert werden: GitHub → Actions → „Instagram-Posts“ → „…“ → „Disable workflow“. Die Betreiberin oder Claude kann das machen.
   - Bis dahin n8n nur im Testmodus laufen lassen: alles prüfen, aber nicht veröffentlichen.
 - Beide Systeme schreiben in dieselben Status-Dateien. Ein Eintrag, der dort steht, wird von keinem der beiden noch einmal gepostet.
 - Der X-Workflow („X-Posts“, `x.yml`) bleibt unverändert bei GitHub.
