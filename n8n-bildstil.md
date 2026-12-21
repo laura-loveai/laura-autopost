@@ -28,6 +28,12 @@
   - Feed-Beitrag: 4:5, 1440×1800
   - Story: 9:16, 1080×1920, unten ein weißes Pillen-Label mit „More of me · link in bio“ (Schrift DM Sans)
   - Reel: 9:16
+- **Karussells (Laras Wunsch vom 21.12.2026):** Feed-Beiträge möglichst oft als Karussell statt als Einzelbild, z. B. jeden zweiten Beitrag.
+  - 3–4 Bilder **aus derselben Szene**: gleicher Ort, gleiches Outfit, gleiches Licht.
+  - Von Bild zu Bild nur leicht verändert: andere Pose, anderer Blick, mal näher und mal weiter weg, einmal von der Seite oder von hinten über die Schulter.
+  - Im Plan als `"bilder": ["…-1.jpg", "…-2.jpg", "…-3.jpg"]` statt `"bild"` eintragen, alle Bilder im Format 4:5 (1440×1800).
+  - Das erste Bild ist das stärkste, es erscheint im Feed.
+  - Tipp: Für dieselbe Szene den Prompt gleich lassen und nur den Teil mit Pose und Blickrichtung ändern.
 - **Captions:** auf Englisch, kurz, mit einer Frage an die Follower. Dazu die Hashtags `#aimodel #virtualinfluencer #aigenerated #aigirl`.
 - **Feed-Posts und Reels sind auf beiden Konten immer verschieden.** Storys dürfen auf beiden Konten gleich sein.
 - **Einmal pro Woche ein Fanvue-Teaser:** ein Bild, das zum Fanvue-Shooting der Woche passt (gleicher Ort, gleiches Thema), aber Instagram-tauglich angezogen. Caption zum Beispiel: „The rest of this shoot is on my page ⬇️“.
