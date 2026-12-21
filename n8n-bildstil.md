@@ -22,7 +22,19 @@
 ## Instagram (@laura_loveai und @laura.velvet.xo)
 - **Meistens sexy:** figurbetonte Kleider, Tops mit Ausschnitt, Bikini am Strand oder Pool. Ab und zu eine Pose von hinten mit Blick über die Schulter.
 - **Etwa jedes 4. Bild** hochgeschlossen oder gemütlich, zum Beispiel Rollkragenkleid oder Strick am Kamin. Auch diese Kleidung ist figurbetont.
-- **Reels:** immer sexy angezogen und mit Ausschnitt. Laura tanzt, läuft auf die Kamera zu, steigt aus dem Auto oder Ähnliches.
+- **Reels:** immer sexy angezogen und mit Ausschnitt.
+  - **Meistens sexy tanzen** (Laras Wunsch vom 21.12.2026), zum Beispiel:
+    - Hüftschwung vor dem Spiegel
+    - verspieltes Tanzen am Pool
+    - im Wohnzimmer oder Schlafzimmer
+    - auf der Dachterrasse
+  - Ab und zu auch: Laura läuft auf die Kamera zu oder steigt aus dem Auto.
+  - **Keine Club-Szenen.**
+  - **REELS OHNE SPRECHEN:** Laura sagt in Reels nichts und bewegt nicht die Lippen.
+    - In den Video-Prompt immer schreiben: „She does not talk at all: no talking, no dialogue, no speech, lips closed or smiling silently the whole time.“
+    - Danach die Tonspur durch Stille ersetzen, denn das Video-Modell fügt sonst oft Sprache hinzu.
+    - Vor dem Posten das Video ansehen. Bewegt sie die Lippen wie beim Sprechen, darf das Reel nicht gepostet werden. Dann entweder nur die Sekunden ohne Sprechen als Zeitlupe nehmen oder neu erzeugen.
+  - Gesprochen wird **nur** in Sprech-Storys, und die nur ab und zu, nach Absprache mit Lara.
 - **Sprech-Storys:** Selfie-Video, in dem Laura 1–2 kurze Sätze auf Englisch sagt, mit warmer, freundlicher Stimme. Sie ist dabei sexy angezogen.
 - **Formate:**
   - Feed-Beitrag: 4:5, 1440×1800
@@ -58,6 +70,9 @@
 Jedes Bild ansehen und nur posten, wenn alles passt:
 - Das Gesicht ist das gleiche wie auf den anderen Laura-Bildern.
 - Hände und Finger sind normal.
+- Genau zwei Arme und zwei Hände.
+- **Keine Spiegel-Fehler:** Schaut Laura in die Kamera, darf das Spiegelbild nicht ebenfalls in die Kamera schauen. Szenen mit Spiegel am besten ganz vermeiden.
+- Figur: schmale Taille und schlanke Beine mit voller Oberweite. Wirkt Laura insgesamt zu kräftig, das Bild neu erzeugen.
 - Es gibt keinen verzerrten Text im Bild.
 - Die Figur passt (volle Oberweite).
 - Die Regeln oben sind eingehalten.
