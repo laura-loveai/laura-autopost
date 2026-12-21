@@ -21,6 +21,14 @@
 
 ## Instagram (@laura_loveai und @laura.velvet.xo)
 - **Meistens sexy:** figurbetonte Kleider, Tops mit Ausschnitt, Bikini am Strand oder Pool. Ab und zu eine Pose von hinten mit Blick über die Schulter.
+- **Auch freizügigere Motive einplanen (Laras Wunsch vom 21.12.2026)**, ähnlich wie auf X, aber Instagram-tauglich. Diese Motive regelmäßig einbauen, z. B. jeden zweiten Beitrag:
+  - Bikini am Pool, am Strand, auf der Yacht oder im Whirlpool
+  - Satin-Pyjama, Seiden-Bademantel über einem Bikini-Top
+  - Oversize-Hemd über einem Bralette
+  - Sport-BH und Leggings, Tanktop mit Shorts
+  - Satin-Slipdress mit tiefem Ausschnitt
+- **Reine Dessous** (Spitzen-Unterwäsche, Bodys mit Strümpfen, Santa-Dessous) bleiben auf X und Fanvue. Bei Instagram droht sonst weniger Reichweite oder eine Kontosperre.
+- Dieselben Bilder dürfen auf X und auf beiden Instagram-Konten erscheinen. Pro Konto gilt weiterhin höchstens ein Feed-Beitrag pro Tag.
 - **Etwa jedes 4. Bild** hochgeschlossen oder gemütlich, zum Beispiel Rollkragenkleid oder Strick am Kamin. Auch diese Kleidung ist figurbetont.
 - **Reels:** immer sexy angezogen und mit Ausschnitt.
   - **Meistens sexy tanzen** (Laras Wunsch vom 21.12.2026), zum Beispiel:
