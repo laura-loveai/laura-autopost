@@ -78,3 +78,29 @@ Jedes Bild ansehen und nur posten, wenn alles passt:
 - Die Regeln oben sind eingehalten.
 
 Bei Fehlern neu erzeugen.
+
+## Automatische Bildprüfung in n8n
+n8n selbst kann keine Bilder ansehen. Es kann aber jedes Bild vor dem Posten an ein **KI-Modell mit Bilderkennung** schicken und erst bei „OK“ posten. Geeignet ist zum Beispiel der Anthropic-Knoten (Claude), der OpenAI-Knoten (GPT-4o) oder Google Gemini. Das kostet etwa 1 Cent pro Bild.
+
+**So baust du es ein:**
+1. Nach dem Erzeugen des Bildes (bei Reels: 3 Standbilder aus Anfang, Mitte und Ende) einen KI-Knoten mit Bild-Eingabe einfügen.
+2. Ihm diese Anweisung geben:
+
+```
+You are a strict quality checker for photos of an AI model named Laura.
+Check the image and answer ONLY with JSON: {"ok": true/false, "reasons": ["..."]}.
+Set ok=false if ANY of these is true:
+- a person has more or fewer than 2 arms, 2 hands, 2 legs, or deformed/extra fingers
+- a mirror reflection is impossible (e.g. she looks at the camera AND her reflection also looks at the camera, or the reflection does not match her pose)
+- her face looks clearly different from a young adult woman with long wavy honey-blonde hair
+- she looks overweight or her body proportions look distorted (she should have a slim waist, slender legs and a full bust)
+- any nudity, see-through clothing or explicit pose (for Instagram images)
+- garbled text, logos or watermarks are visible
+- for video frames: her mouth is open as if she is talking
+Otherwise set ok=true.
+```
+
+3. Danach eine **IF-Weiche**:
+   - bei `ok = true` → posten
+   - bei `ok = false` → das Bild neu erzeugen, höchstens 2 Versuche. Danach Lara benachrichtigen und das Bild **nicht** posten.
+4. Die Gründe (`reasons`) mitprotokollieren. So sieht man später, welche Fehler oft vorkommen.
