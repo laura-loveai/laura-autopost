@@ -232,6 +232,14 @@
     "freigegeben": true
   },
   {
+    "id": "fv-30-12-a",
+    "datum": "2026-12-30 15:00",
+    "bild": "bilder/storys/fv-pool.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "reel-30-12",
     "datum": "2026-12-30 18:30",
     "video": "bilder/reels/reel-30-12.mp4",
@@ -239,9 +247,25 @@
     "freigegeben": true
   },
   {
+    "id": "fv-30-12-b",
+    "datum": "2026-12-30 20:00",
+    "bild": "bilder/storys/fv-rooftop.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "story-31-12",
     "datum": "2026-12-31 12:00",
     "bild": "bilder/storys/st-31-12.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "fv-31-12-a",
+    "datum": "2026-12-31 15:00",
+    "bild": "bilder/storys/fv-strand.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
