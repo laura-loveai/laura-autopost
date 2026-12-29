@@ -112,3 +112,18 @@ Otherwise set ok=true.
    - bei `ok = true` → posten
    - bei `ok = false` → das Bild neu erzeugen, höchstens 2 Versuche. Danach Lara benachrichtigen und das Bild **nicht** posten.
 4. Die Gründe (`reasons`) mitprotokollieren. So sieht man später, welche Fehler oft vorkommen.
+
+## Fanvue-Werbung in den Instagram-Storys (Laras Wunsch vom 29.12.2026)
+- **Jeden Tag 2 Werbe-Storys** auf beiden Instagram-Konten, mit denselben Storys auf beiden. Gute Zeiten sind 15:00 und 20:00 Uhr, die normale Story läuft um 12:00.
+- **Bilder:** die kostenlosen (`frei-`) und Abo-Bilder (`abo-`), die n8n für Fanvue erstellt. Nur Bilder, die Instagram erlaubt: bekleidet, nichts Durchsichtiges, keine Nacktheit.
+- **Aufbau wie Laras Beispiel:**
+  - Format 1080×1920.
+  - Das 4:5-Bild steht in voller Breite in der Mitte, 1080×1350.
+  - Oben und unten wird mit einer unscharfen, vergrößerten Version desselben Bildes aufgefüllt.
+  - Unten im Bild steht weiße, fette Schrift auf schwarzen, abgerundeten Kästen, zweizeilig:
+    `Unlock more on fanvue`
+    `Link in my bio ❤️`
+- **Die normalen Storys bekommen KEIN „More of me · link in bio“ mehr.** Das Bild bleibt, der Text fällt weg.
+- Im Plan als Story eintragen (`"story": true`, `"caption": ""`), in beiden Plan-Dateien.
+- **Achtung:** Das Wort „fanvue“ in einer Instagram-Story kann zu weniger Reichweite führen. Lara hat sich bewusst dafür entschieden.
+- Die Story-Bilder müssen ins öffentliche Repository (laura-autopost), damit Instagram sie abrufen kann. Dort liegen nur die fertigen Story-Bilder, keine weiteren Fanvue-Inhalte.
