@@ -262,7 +262,7 @@
     "bild": "bilder/storys/fv-strand.jpg",
     "caption": "",
     "story": true,
-    "freigegeben": false
+    "freigegeben": true
   },
   {
     "id": "post-31-12",
