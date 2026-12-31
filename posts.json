@@ -268,7 +268,7 @@
     "bild": "bilder/storys/fv-strand.jpg",
     "caption": "",
     "story": true,
-    "freigegeben": true
+    "freigegeben": false
   },
   {
     "id": "silvester",
