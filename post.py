@@ -4,7 +4,9 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-API = "https://graph.instagram.com/" + os.getenv("IG_API_VERSION", "v26.0")
+FB_TOKEN = os.getenv("IG_TOKEN", "").strip().startswith("EAA")  # Facebook-Login-Token statt Instagram-Login
+API = ("https://graph.facebook.com/" if FB_TOKEN else "https://graph.instagram.com/") + os.getenv("IG_API_VERSION", "v26.0")
+IG_ID = os.getenv("IG_USER_ID", "")
 ACCOUNT = os.getenv("IG_ACCOUNT", "laura_loveai")
 DELAY = timedelta(minutes=int(os.getenv("DELAY_MIN", "0")))
 TZ = ZoneInfo("Europe/Berlin")
@@ -19,7 +21,7 @@ def call(method, path, **params):
     if method == "GET" and data:
         url += "?" + data.decode()
     req = urllib.request.Request(url, data=data if method == "POST" else None, method=method,
-                                 headers={"Authorization": "Bearer " + os.environ["IG_TOKEN"]})
+                                 headers={"Authorization": "Bearer " + os.environ["IG_TOKEN"].strip()})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
@@ -99,14 +101,20 @@ def main():
     if not due and not dry:
         print("Nichts fällig.")
         return 0
-    me = call("GET", "me", fields="user_id,username")
+    if FB_TOKEN:
+        if not IG_ID:
+            raise RuntimeError("Facebook-Token (EAA…) braucht IG_USER_ID im Workflow")
+        me = call("GET", IG_ID, fields="id,username")
+        me["user_id"] = me["id"]
+    else:
+        me = call("GET", "me", fields="user_id,username")
     if me["username"] != ACCOUNT:
         raise RuntimeError(f"Falsches Konto: {me['username']}")
     print(f"Verbunden mit @{ACCOUNT}. Fällig: {len(due)}")
     if not due:
         return 0
     recent = {m.get("caption", "").strip(): m["id"]
-              for m in call("GET", "me/media", fields="id,caption", limit=25).get("data", [])}
+              for m in call("GET", f"{me['user_id']}/media", fields="id,caption", limit=25).get("data", [])}
     errors = 0
     for p in due:
         try:

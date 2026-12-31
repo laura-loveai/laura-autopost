@@ -30,6 +30,7 @@ jobs:
             state: posted-solene.json
             posts: posts-solene.json
             delay: "0"
+            ig_id: "17841479800435075"
 #         - account: laura.velvet.xo
 #           token: LAURANEW
 #           state: posted-laura.love.ai.json
@@ -46,6 +47,7 @@ jobs:
           STATE_FILE: ${{ matrix.state }}
           POSTS_FILE: ${{ matrix.posts }}
           DELAY_MIN: ${{ matrix.delay }}
+          IG_USER_ID: ${{ matrix.ig_id }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
         run: python3 post.py
       - name: Stand speichern
