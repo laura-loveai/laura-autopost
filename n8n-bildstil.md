@@ -127,3 +127,15 @@ Otherwise set ok=true.
 - Im Plan als Story eintragen (`"story": true`, `"caption": ""`), in beiden Plan-Dateien.
 - **Achtung:** Das Wort „fanvue“ in einer Instagram-Story kann zu weniger Reichweite führen. Lara hat sich bewusst dafür entschieden.
 - Die Story-Bilder müssen ins öffentliche Repository (laura-autopost), damit Instagram sie abrufen kann. Dort liegen nur die fertigen Story-Bilder, keine weiteren Fanvue-Inhalte.
+
+## Neues Konto @laura_solene_ (seit 31.12.2026): Influencer-Stil
+Plan `posts-solene.json`, Status `posted-solene.json`, Bilder `bilder/solene/`, Secret `LAURANEW` (Facebook-Login-Token, EAA…; Konto-ID 17841479800435075 steht im Workflow).
+- **Vorbild:** ein großes KI-Influencerinnen-Profil im „virtual bestie“-Stil. Teurer, gepflegter, nahbarer Look statt Pin-up.
+- **Haare (Laras Wunsch 31.12.):** **deutlich blonder**, also hell- bis platinblond mit warmem Schimmer statt honigblond. **Frisuren abwechseln:** lang und glatt, große Wellen, hoher Messy Bun, Sleek Ponytail, halb hochgesteckt, Zöpfe oder geflochten, Haarspange oder Haarschleife. Nie zweimal hintereinander dieselbe Frisur.
+  Prompt-Baustein: `light platinum-blonde hair with warm golden highlights, styled in [Frisur]`
+- **Make-up:** Soft Glam: betonte Wimpern, feiner Lidstrich, rosiges Rouge, glänzende Nude-Lippen, strahlende Haut.
+- **Bildausschnitt:** oft Nahaufnahme von Gesicht und Oberkörper oder Selfie-Gefühl, dazu Ganzkörper-Outfit-Bilder.
+- **Motive:** Luxus-Alltag: Restaurants, Cafés, Shopping, Autos, Hotels, Reisen, Wohnung, Fertigmachen, Jahreszeiten und Feste.
+- **Kleidung:** schick und figurbetont erlaubt, aber KEINE Dessous, nichts Durchsichtiges, kein Fanvue-Bezug, KEIN Link in Bio und Text.
+- **Texte:** freundlich und persönlich, „bestie“-Ton, eine Frage an die Follower, dazu 3 Hashtags inklusive #aigenerated.
+- **Reels:** natürlich wie Handy-Selfie-Videos: kleine echte Momente (Haare richten, lächeln, wegschauen, Hand aufs Herz), im Auto, im Restaurant, beim Fertigmachen. Kein Sprechen. Nur nach Laras Freigabe erstellen.
