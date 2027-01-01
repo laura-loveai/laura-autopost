@@ -49,10 +49,26 @@
     "freigegeben": true
   },
   {
+    "id": "so-st-02a",
+    "datum": "2027-01-02 12:00",
+    "bild": "bilder/solene/storys/st-02a.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "so-02-01",
     "datum": "2027-01-02 18:30",
     "bild": "bilder/solene/w-02.jpg",
     "caption": "Werbung (unbezahlt, Markennennung) · New year, same G 🖤 Mercedes-Benz G-Class kind of morning. Would you drive or ride shotgun? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-st-03a",
+    "datum": "2027-01-03 12:00",
+    "bild": "bilder/solene/storys/st-03a.jpg",
+    "caption": "",
+    "story": true,
     "freigegeben": true
   },
   {
@@ -67,10 +83,26 @@
     "freigegeben": true
   },
   {
+    "id": "so-st-04a",
+    "datum": "2027-01-04 12:00",
+    "bild": "bilder/solene/storys/st-04a.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "so-04-01",
     "datum": "2027-01-04 18:30",
     "bild": "bilder/solene/w-04.jpg",
     "caption": "Champagne brunch because it's Monday and we deserve it 🥂 Croissant or pancakes? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-st-05a",
+    "datum": "2027-01-05 12:00",
+    "bild": "bilder/solene/storys/st-05a.jpg",
+    "caption": "",
+    "story": true,
     "freigegeben": true
   },
   {
@@ -81,6 +113,22 @@
     "freigegeben": true
   },
   {
+    "id": "so-st-06a",
+    "datum": "2027-01-06 12:00",
+    "bild": "bilder/solene/storys/st-06a.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "so-st-07a",
+    "datum": "2027-01-07 12:00",
+    "bild": "bilder/solene/storys/st-07a.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "so-07-01",
     "datum": "2027-01-07 18:30",
     "bild": "bilder/solene/w-07.jpg",
@@ -88,10 +136,26 @@
     "freigegeben": true
   },
   {
+    "id": "so-st-08a",
+    "datum": "2027-01-08 12:00",
+    "bild": "bilder/solene/storys/st-08a.jpg",
+    "caption": "",
+    "story": true,
+    "freigegeben": true
+  },
+  {
     "id": "so-08-01",
     "datum": "2027-01-08 18:30",
     "bild": "bilder/solene/w-08.jpg",
     "caption": "Red dress, city lights, Friday night ❤️ Where are we going? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-st-08b",
+    "datum": "2027-01-08 21:00",
+    "bild": "bilder/solene/storys/st-08b.jpg",
+    "caption": "",
+    "story": true,
     "freigegeben": true
   }
 ]
