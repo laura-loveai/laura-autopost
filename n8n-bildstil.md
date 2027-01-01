@@ -133,7 +133,7 @@ Plan `posts-solene.json`, Status `posted-solene.json`, Bilder `bilder/solene/`, 
 - **Vorbild:** ein großes KI-Influencerinnen-Profil im „virtual bestie“-Stil. Teurer, gepflegter, nahbarer Look statt Pin-up.
 - **Haare (Laras Wunsch 31.12.):** **deutlich blonder**, also hell- bis platinblond mit warmem Schimmer statt honigblond. **Frisuren abwechseln:** lang und glatt, große Wellen, hoher Messy Bun, Sleek Ponytail, halb hochgesteckt, Zöpfe oder geflochten, Haarspange oder Haarschleife. Nie zweimal hintereinander dieselbe Frisur.
   Prompt-Baustein: `light platinum-blonde hair with warm golden highlights, styled in [Frisur]`
-- **Mage-Figur für @laura_solene_: `@laura-sole-0y2w`** (seit 1.1.2027, Vorlage: Café-Bild platinblond). Für dieses Konto NICHT mehr @laura2-0zkz verwenden.
+- **Mage-Figur für @laura_solene_: `@laura-sole-k00n`** (seit 1.1.2027 abends, Vorlage: lange platinblonde Wellen, volle Lippen, lange Wimpern, natürliche Brauen, kaum Make-up – Make-up pro Szene im Prompt angeben). Für dieses Konto NICHT mehr @laura2-0zkz verwenden.
 - **Haut (Laras Wunsch 1.1.):** warm gebräunt, „warm sun-kissed golden tan skin“. Blondton in jedem Bild gleich: keine honig- oder dunkelblonden Töne, kein dunkler Ansatz.
 - **Make-up:** Soft Glam: betonte Wimpern, feiner Lidstrich, rosiges Rouge, glänzende Nude-Lippen, strahlende Haut.
 - **Bildausschnitt:** oft Nahaufnahme von Gesicht und Oberkörper oder Selfie-Gefühl, dazu Ganzkörper-Outfit-Bilder.
