@@ -47,5 +47,62 @@
     "bild": "bilder/solene/neu-01-01-e.jpg",
     "caption": "Golden hour from up here never gets old 🌇 Braid or waves, which look do you prefer? #aigenerated #virtualinfluencer #aimodel",
     "freigegeben": true
+  },
+  {
+    "id": "so-02-01",
+    "datum": "2027-01-02 18:30",
+    "bild": "bilder/solene/w-02.jpg",
+    "caption": "Werbung (unbezahlt, Markennennung) · New year, same G 🖤 Mercedes-Benz G-Class kind of morning. Would you drive or ride shotgun? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-03-01",
+    "datum": "2027-01-03 18:30",
+    "bilder": [
+      "bilder/solene/w-03a.jpg",
+      "bilder/solene/w-03b.jpg",
+      "bilder/solene/w-03c.jpg"
+    ],
+    "caption": "Werbung (unbezahlt, Markennennung) · Treated myself to my first Cartier Love bracelet 🥹❤️ Swipe to see it. Gold or silver, bestie? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-04-01",
+    "datum": "2027-01-04 18:30",
+    "bild": "bilder/solene/w-04.jpg",
+    "caption": "Champagne brunch because it's Monday and we deserve it 🥂 Croissant or pancakes? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-reel-05-01",
+    "datum": "2027-01-05 18:30",
+    "video": "bilder/solene/reels/reel-05-01.mp4",
+    "caption": "Lip gloss check before we go out 💋 What's your must-have beauty product? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-06-01",
+    "datum": "2027-01-06 18:30",
+    "bilder": [
+      "bilder/solene/w-06a.jpg",
+      "bilder/solene/w-06b.jpg",
+      "bilder/solene/w-06c.jpg"
+    ],
+    "caption": "Spa day in January, best decision ever 🤍 Swipe for the full vibe. Pool or sauna? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-07-01",
+    "datum": "2027-01-07 18:30",
+    "bild": "bilder/solene/w-07.jpg",
+    "caption": "Post-workout glow 💪 Morning or evening workouts? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-08-01",
+    "datum": "2027-01-08 18:30",
+    "bild": "bilder/solene/w-08.jpg",
+    "caption": "Red dress, city lights, Friday night ❤️ Where are we going? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
   }
 ]
