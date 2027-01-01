@@ -49,9 +49,9 @@
     "freigegeben": true
   },
   {
-    "id": "so-st-02a",
+    "id": "so-sn-02",
     "datum": "2027-01-02 12:00",
-    "bild": "bilder/solene/storys/st-02a.jpg",
+    "bild": "bilder/solene/storys/sn-02.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
@@ -64,9 +64,9 @@
     "freigegeben": true
   },
   {
-    "id": "so-st-03a",
+    "id": "so-sn-03",
     "datum": "2027-01-03 12:00",
-    "bild": "bilder/solene/storys/st-03a.jpg",
+    "bild": "bilder/solene/storys/sn-03.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
@@ -83,9 +83,9 @@
     "freigegeben": true
   },
   {
-    "id": "so-st-04a",
+    "id": "so-sn-04",
     "datum": "2027-01-04 12:00",
-    "bild": "bilder/solene/storys/st-04a.jpg",
+    "bild": "bilder/solene/storys/sn-04.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
@@ -98,9 +98,9 @@
     "freigegeben": true
   },
   {
-    "id": "so-st-05a",
+    "id": "so-sn-05",
     "datum": "2027-01-05 12:00",
-    "bild": "bilder/solene/storys/st-05a.jpg",
+    "bild": "bilder/solene/storys/sn-05.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
@@ -113,17 +113,17 @@
     "freigegeben": true
   },
   {
-    "id": "so-st-06a",
+    "id": "so-sn-06",
     "datum": "2027-01-06 12:00",
-    "bild": "bilder/solene/storys/st-06a.jpg",
+    "bild": "bilder/solene/storys/sn-06.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
   },
   {
-    "id": "so-st-07a",
+    "id": "so-sn-07",
     "datum": "2027-01-07 12:00",
-    "bild": "bilder/solene/storys/st-07a.jpg",
+    "bild": "bilder/solene/storys/sn-07.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
@@ -136,9 +136,9 @@
     "freigegeben": true
   },
   {
-    "id": "so-st-08a",
+    "id": "so-sn-08a",
     "datum": "2027-01-08 12:00",
-    "bild": "bilder/solene/storys/st-08a.jpg",
+    "bild": "bilder/solene/storys/sn-08a.jpg",
     "caption": "",
     "story": true,
     "freigegeben": true
@@ -151,11 +151,67 @@
     "freigegeben": true
   },
   {
-    "id": "so-st-08b",
+    "id": "so-sn-08b",
     "datum": "2027-01-08 21:00",
-    "bild": "bilder/solene/storys/st-08b.jpg",
+    "bild": "bilder/solene/storys/sn-08b.jpg",
     "caption": "",
     "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-02a",
+    "datum": "2027-01-09 18:30",
+    "bild": "bilder/solene/feed-st-02a.jpg",
+    "caption": "Slow mornings are my favourite luxury ☕🤍 How do you start your day? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-03a",
+    "datum": "2027-01-10 18:30",
+    "bild": "bilder/solene/feed-st-03a.jpg",
+    "caption": "Outfit of the day: camel coat era 🤎 Yay or nay? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-04a",
+    "datum": "2027-01-11 18:30",
+    "bild": "bilder/solene/feed-st-04a.jpg",
+    "caption": "Coffee walks and winter sun ☀️ Perfect Monday? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-05a",
+    "datum": "2027-01-12 18:30",
+    "bild": "bilder/solene/feed-st-05a.jpg",
+    "caption": "Fresh nails, fresh week 💅 Nude or red? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-06a",
+    "datum": "2027-01-13 18:30",
+    "bild": "bilder/solene/feed-st-06a.jpg",
+    "caption": "Candles, fireplace and a good book 🕯️ What are you reading? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-07a",
+    "datum": "2027-01-14 18:30",
+    "bild": "bilder/solene/feed-st-07a.jpg",
+    "caption": "Post-workout smoothie hits different 💪 Favourite flavour? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-08a",
+    "datum": "2027-01-15 18:30",
+    "bild": "bilder/solene/feed-st-08a.jpg",
+    "caption": "Getting ready is half the fun ✨ Gold or silver jewelry? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-08b",
+    "datum": "2027-01-16 18:30",
+    "bild": "bilder/solene/feed-st-08b.jpg",
+    "caption": "Martini o'clock 🍸 Friday plans? #aigenerated #virtualinfluencer #aimodel",
     "freigegeben": true
   }
 ]
