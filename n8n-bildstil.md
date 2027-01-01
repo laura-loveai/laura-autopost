@@ -147,3 +147,9 @@ Plan `posts-solene.json`, Status `posted-solene.json`, Bilder `bilder/solene/`, 
 - Reels dürfen so wirken, als würde jemand anderes sie filmen (oder Handy aufgestellt) – sie muss das Handy nicht selbst halten.
 - Nachbearbeitung gegen glasige KI-Haut: Glanzlichter abschwächen, Sättigung leicht runter, Korn + leichte Handy-Kompression (ffmpeg-Filter wie in den Reels vom 1.1.).
 - Bevorzugt Bild-zu-Video: erst realistisches Handy-Foto (oder vorhandenes Story-Bild) erstellen und prüfen, dann mit Plum Fast `first_image` (Data-URL ≤3 MB) animieren. Figur im Frame-Modus nicht gleichzeitig mitgeben. Sieht deutlich natürlicher aus (Mimik, Hautfalten).
+
+### Make-up passend zur Situation (@laura_solene_, Laras Wunsch 1.1.2027)
+- Morgens im Bett / Couch / zu Hause: ungeschminkt oder fast ungeschminkt (nur Lippenpflege, evtl. Mascara), leicht verschlafen, natürliche Haut.
+- Alltag, Café, Shopping, Sport: leichtes Tages-Make-up (Concealer, Mascara, Lipbalm), Sport eher ohne.
+- Ausgehen, Restaurant, Bar, Events: Soft Glam bis Abend-Make-up (definierte Wimpern, Rouge, Lippenfarbe).
+- Das Wort „soft glam“ NICHT mehr fest in jeden Basis-Prompt schreiben, sondern pro Szene das passende Make-up angeben.
