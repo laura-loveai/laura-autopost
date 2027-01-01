@@ -141,3 +141,8 @@ Plan `posts-solene.json`, Status `posted-solene.json`, Bilder `bilder/solene/`, 
 - **Kleidung:** schick und figurbetont erlaubt, aber KEINE Dessous, nichts Durchsichtiges, kein Fanvue-Bezug, KEIN Link in Bio und Text.
 - **Texte:** freundlich und persönlich, „bestie“-Ton, eine Frage an die Follower, dazu 3 Hashtags inklusive #aigenerated.
 - **Reels:** natürlich wie Handy-Selfie-Videos: kleine echte Momente (Haare richten, lächeln, wegschauen, Hand aufs Herz), im Auto, im Restaurant, beim Fertigmachen. Kein Sprechen. Nur nach Laras Freigabe erstellen.
+
+### Reels-Logik (@laura_solene_, seit 1.1.2027)
+- Vor dem Posten jedes Reel auf Logik prüfen: genau zwei Arme, und wer filmt? Hält sie ein Handy im Bild, darf es nicht zugleich ihre Kamera sein.
+- Reels dürfen so wirken, als würde jemand anderes sie filmen (oder Handy aufgestellt) – sie muss das Handy nicht selbst halten.
+- Nachbearbeitung gegen glasige KI-Haut: Glanzlichter abschwächen, Sättigung leicht runter, Korn + leichte Handy-Kompression (ffmpeg-Filter wie in den Reels vom 1.1.).
