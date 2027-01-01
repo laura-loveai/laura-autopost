@@ -146,3 +146,4 @@ Plan `posts-solene.json`, Status `posted-solene.json`, Bilder `bilder/solene/`, 
 - Vor dem Posten jedes Reel auf Logik prüfen: genau zwei Arme, und wer filmt? Hält sie ein Handy im Bild, darf es nicht zugleich ihre Kamera sein.
 - Reels dürfen so wirken, als würde jemand anderes sie filmen (oder Handy aufgestellt) – sie muss das Handy nicht selbst halten.
 - Nachbearbeitung gegen glasige KI-Haut: Glanzlichter abschwächen, Sättigung leicht runter, Korn + leichte Handy-Kompression (ffmpeg-Filter wie in den Reels vom 1.1.).
+- Bevorzugt Bild-zu-Video: erst realistisches Handy-Foto (oder vorhandenes Story-Bild) erstellen und prüfen, dann mit Plum Fast `first_image` (Data-URL ≤3 MB) animieren. Figur im Frame-Modus nicht gleichzeitig mitgeben. Sieht deutlich natürlicher aus (Mimik, Hautfalten).

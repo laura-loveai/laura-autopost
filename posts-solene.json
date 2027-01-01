@@ -166,10 +166,10 @@
     "freigegeben": true
   },
   {
-    "id": "so-feed-st-02a",
+    "id": "so-reel-r-latte",
     "datum": "2027-01-09 18:30",
-    "bild": "bilder/solene/feed-st-02a.jpg",
-    "caption": "Slow mornings are my favourite luxury ☕🤍 How do you start your day? #aigenerated #virtualinfluencer #aimodel",
+    "video": "bilder/solene/reels/r-latte.mp4",
+    "caption": "Iced latte all year, no matter what 🧊☕ Team iced or team hot? #aigenerated #virtualinfluencer #relatable",
     "freigegeben": true
   },
   {
@@ -233,6 +233,13 @@
     "datum": "2027-01-18 18:30",
     "bild": "bilder/solene/feed-st-07a.jpg",
     "caption": "Post-workout smoothie hits different 💪 Favourite flavour? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
+    "id": "so-feed-st-02a",
+    "datum": "2027-01-19 18:30",
+    "bild": "bilder/solene/feed-st-02a.jpg",
+    "caption": "Slow mornings are my favourite luxury ☕🤍 How do you start your day? #aigenerated #virtualinfluencer #aimodel",
     "freigegeben": true
   }
 ]
