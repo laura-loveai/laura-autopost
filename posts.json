@@ -293,14 +293,11 @@
     "freigegeben": true
   },
   {
-    "id": "xm-02-01",
-    "datum": "2027-01-02 10:15",
-    "bilder": [
-      "bilder/loveai/xm-a1.jpg",
-      "bilder/loveai/xm-a2.jpg"
-    ],
-    "caption": "Still not ready to let the holidays go 🎄❤️ Which one is your favourite, 1 or 2? #aigenerated #virtualinfluencer #aimodel",
-    "freigegeben": false
+    "id": "xm-a1",
+    "datum": "2027-01-02 10:30",
+    "bild": "bilder/loveai/xm-a1.jpg",
+    "caption": "Still not ready to let the holidays go 🎄❤️ Who else is still in Christmas mode? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
   },
   {
     "id": "story-02-01",
@@ -308,6 +305,13 @@
     "bild": "bilder/storys/st-02-01.jpg",
     "caption": "",
     "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "xm-a2",
+    "datum": "2027-01-02 15:00",
+    "bild": "bilder/loveai/xm-a2.jpg",
+    "caption": "Santa's favourite helper 🎅🏼 Naughty or nice list? #aigenerated #virtualinfluencer #aimodel",
     "freigegeben": true
   },
   {
@@ -322,7 +326,7 @@
     "datum": "2027-01-03 10:30",
     "bild": "bilder/x/x-05.jpg",
     "caption": "Leg day done. Now cuddles? 🏋️‍♀️ Who's coming? #aigenerated #virtualinfluencer #aimodel",
-    "freigegeben": false
+    "freigegeben": true
   },
   {
     "id": "story-03-01",
@@ -340,14 +344,11 @@
     "freigegeben": true
   },
   {
-    "id": "xm-04-01",
+    "id": "xm-b1",
     "datum": "2027-01-04 10:30",
-    "bilder": [
-      "bilder/loveai/xm-b1.jpg",
-      "bilder/loveai/xm-b2.jpg"
-    ],
-    "caption": "Lazy morning or holiday mood? Swipe and tell me 🤍❤️ #aigenerated #virtualinfluencer #aimodel",
-    "freigegeben": false
+    "bild": "bilder/loveai/xm-b1.jpg",
+    "caption": "Lazy morning in his shirt 🤍 Coffee or stay in bed? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
   },
   {
     "id": "story-04-01",
@@ -355,6 +356,13 @@
     "bild": "bilder/storys/st-04-01.jpg",
     "caption": "",
     "story": true,
+    "freigegeben": true
+  },
+  {
+    "id": "xm-b2",
+    "datum": "2027-01-04 15:00",
+    "bild": "bilder/loveai/xm-b2.jpg",
+    "caption": "Holiday mood isn't over yet ❤️ Rate the fit 1–10 #aigenerated #virtualinfluencer #aimodel",
     "freigegeben": true
   },
   {
@@ -369,7 +377,7 @@
     "datum": "2027-01-05 10:30",
     "bild": "bilder/x/x-10.jpg",
     "caption": "City lights, silk dress, cold wind ✨ Where should we go tonight? #aigenerated #virtualinfluencer #aimodel",
-    "freigegeben": false
+    "freigegeben": true
   },
   {
     "id": "story-05-01",
@@ -428,7 +436,7 @@
     "datum": "2027-01-09 10:30",
     "bild": "bilder/x/x-18.jpg",
     "caption": "Floating into 2027 like 🌴 Beach or city, bestie? #aigenerated #virtualinfluencer #aimodel",
-    "freigegeben": false
+    "freigegeben": true
   },
   {
     "id": "x2-x-11",
