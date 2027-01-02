@@ -293,6 +293,16 @@
     "freigegeben": true
   },
   {
+    "id": "xm-02-01",
+    "datum": "2027-01-02 10:15",
+    "bilder": [
+      "bilder/loveai/xm-a1.jpg",
+      "bilder/loveai/xm-a2.jpg"
+    ],
+    "caption": "Still not ready to let the holidays go 🎄❤️ Which one is your favourite, 1 or 2? #aigenerated #virtualinfluencer #aimodel",
+    "freigegeben": true
+  },
+  {
     "id": "story-02-01",
     "datum": "2027-01-02 12:00",
     "bild": "bilder/storys/st-02-01.jpg",
@@ -320,6 +330,16 @@
     "datum": "2027-01-03 18:30",
     "bild": "bilder/cafe-notizbuch.jpg",
     "caption": "New year, same coffee addiction ☕ What's your goal for 2027?\n\n#aimodel #virtualinfluencer #aigenerated #coffeelover #aigirl",
+    "freigegeben": true
+  },
+  {
+    "id": "xm-04-01",
+    "datum": "2027-01-04 10:30",
+    "bilder": [
+      "bilder/loveai/xm-b1.jpg",
+      "bilder/loveai/xm-b2.jpg"
+    ],
+    "caption": "Lazy morning or holiday mood? Swipe and tell me 🤍❤️ #aigenerated #virtualinfluencer #aimodel",
     "freigegeben": true
   },
   {
